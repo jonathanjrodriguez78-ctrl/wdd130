@@ -27,12 +27,12 @@
     </header>
     <main>
         <section class="info-empresa">
-            <h1>Companhia de Rafting em Corredeiras</h1>
+            <h1>Extreme Rafting</h1>
             <address>
                 Rua Avestruz, 123<br>
                 Araucária, Curitiba - Paraná<br>
                 <a href="tel:+5541984567002">+55 41 98456-7002</a><br>
-                <a href="infoma@extremerafting.com.br">infoma@extremerafting.com.br</a>
+                <a href="mailto:infoma@extremerafting.com.br">infoma@extremerafting.com.br</a>
             </address>
         </section>
 
@@ -50,18 +50,22 @@
 
                 <fieldset>
                     <legend>Propósito da Mensagem</legend>
-                    <label><input type="radio" name="finalidade" value="geral" required> Dúvida
+                    <label><input type="radio" id="geral" name="finalidade" value="geral" required>
+                        Dúvida
                         Geral</label>
-                    <label><input type="radio" name="finalidade" value="reserva"> Pergunta sobre
+                    <label><input type="radio" id="reserva" name="finalidade" value="reserva">
+                        Pergunta sobre
                         Reserva</label>
-                    <label><input type="radio" name="finalidade" value="sugestao"> Sugestão</label>
+                    <label><input type="radio" id="sugestao" name="finalidade" value="sugestao">
+                        Sugestão</label>
                 </fieldset>
 
                 <label for="mensagem">Mensagem</label>
                 <textarea id="mensagem" name="mensagem" rows="4" placeholder="Digite aqui"
                   required></textarea>
 
-                <label><input type="checkbox" name="newsletter"> Por favor, me inscreva na
+                <label><input type="checkbox" id="newsletter" name="newsletter"> Por favor, me
+                    inscreva na
                     newsletter
                     mensal</label>
 
