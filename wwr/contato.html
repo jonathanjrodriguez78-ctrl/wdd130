@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+      content="Fale com a Extreme Rafting em Araucária: tire dúvidas, pergunte sobre reservas e veja nosso endereço, telefone e e-mail.">
+    <meta name="author" content="Jonathan José Rodríguez Carpio">
+
+    <title>Fale Conosco | Extreme Rafting</title>
+
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="imagens/rafting.jpg" alt="Logotipo da empresa de rafting">
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="passeios.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="info-empresa">
+            <h1>Companhia de Rafting em Corredeiras</h1>
+            <address>
+                Rua Avestruz, 123<br>
+                Araucária, Curitiba - Paraná<br>
+                <a href="tel:+5541984567002">+55 41 98456-7002</a><br>
+                <a href="infoma@extremerafting.com.br">infoma@extremerafting.com.br</a>
+            </address>
+        </section>
+
+        <div class="contato">
+            <iframe class="mapa" title="Mapa da localização da Extreme Rafting"
+              src="https://www.google.com/maps?q=Arauc%C3%A1ria,+PR&amp;output=embed"
+              loading="lazy"></iframe>
+
+            <form class="formulario" method="get">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Digite aqui" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="Digite aqui" required>
+
+                <fieldset>
+                    <legend>Propósito da Mensagem</legend>
+                    <label><input type="radio" name="finalidade" value="geral" required> Dúvida
+                        Geral</label>
+                    <label><input type="radio" name="finalidade" value="reserva"> Pergunta sobre
+                        Reserva</label>
+                    <label><input type="radio" name="finalidade" value="sugestao"> Sugestão</label>
+                </fieldset>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Digite aqui"
+                  required></textarea>
+
+                <label><input type="checkbox" name="newsletter"> Por favor, me inscreva na
+                    newsletter
+                    mensal</label>
+
+                <button type="submit">Entrar em Contato!</button>
+            </form>
+        </div>
+
+        <section class="equipe">
+            <h2>Estamos Aqui para Serví-lo</h2>
+
+            <div class="funcionarios">
+                <figure>
+                    <img src="imagens/funcionario1.jpg" alt="Retrato de Ana Souza">
+                    <figcaption>Amanda Rodríguez, Guia de Rafting</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/funcionario2.jpg" alt="Retrato de Carlos Lima">
+                    <figcaption>Antonio Torres, Instrutor de Segurança</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/funcionario3.jpg" alt="Retrato de Marina Alves">
+                    <figcaption>Mario Alves, Coordenadora de Reservas</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>
+            &copy; 2026 Extreme Rafting | Jonathan Carpio
+        </p>
+
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.svg" alt="Ícone do facebook">
+            </a>
+
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.svg" alt="Ícone do LinkedIn">
+            </a>
+
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.svg" alt="Ícone do instagram">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
